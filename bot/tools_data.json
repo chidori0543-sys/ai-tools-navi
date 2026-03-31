@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Jasper AI",
+    "tagline": "企業向けNo.1 AIライティングツール",
+    "features": ["ブランドボイス学習", "50+言語対応", "SEO最適化モード"],
+    "commission": "30%（継続報酬）",
+    "url": "https://jasper.ai?fpr=aitools-navi"
+  },
+  {
+    "name": "Copy.ai",
+    "tagline": "マーケター必携のAIコピーライティング",
+    "features": ["無料プランあり", "GTMワークフロー", "90+コピーテンプレート"],
+    "commission": "45%（初年度）",
+    "url": "https://copy.ai?via=aitools-navi"
+  },
+  {
+    "name": "Notion AI",
+    "tagline": "ドキュメント作成を10倍速に",
+    "features": ["ドキュメント要約", "文章リライト", "翻訳機能"],
+    "commission": "50%（初年度）",
+    "url": "https://notion.so?r=aitools-navi"
+  },
+  {
+    "name": "Surfer SEO",
+    "tagline": "データ駆動型SEO最適化の決定版",
+    "features": ["コンテンツスコアリング", "SERP Analyzer", "キーワードリサーチ"],
+    "commission": "25%（継続報酬）",
+    "url": "https://surferseo.com?fpr=aitools-navi"
+  },
+  {
+    "name": "Midjourney",
+    "tagline": "最高品質のAI画像生成",
+    "features": ["テキストから画像生成", "スタイルリファレンス", "画像のバリエーション"],
+    "commission": "25%（継続報酬）",
+    "url": "https://midjourney.com?ref=aitools-navi"
+  },
+  {
+    "name": "ChatGPT Plus",
+    "tagline": "世界で最も使われているAIアシスタント",
+    "features": ["GPT-4o搭載", "DALL·E画像生成", "Web検索"],
+    "commission": "~15%",
+    "url": "https://chat.openai.com?ref=aitools-navi"
+  },
+  {
+    "name": "Claude Pro",
+    "tagline": "安全性と精度を極めた次世代AI",
+    "features": ["200Kトークンコンテキスト", "高精度な推論", "コード生成"],
+    "commission": "15%",
+    "url": "https://claude.ai?ref=aitools-navi"
+  },
+  {
+    "name": "Runway ML",
+    "tagline": "プロ品質のAI動画生成・編集",
+    "features": ["テキスト→動画生成", "画像→動画変換", "背景除去"],
+    "commission": "20%（継続報酬）",
+    "url": "https://runwayml.com?ref=aitools-navi"
+  },
+  {
+    "name": "Canva Pro",
+    "tagline": "デザインをAIで誰でもプロ級に",
+    "features": ["Magic Write (AI文章)", "Magic Eraser", "テキスト→画像生成"],
+    "commission": "25-36%",
+    "url": "https://canva.com?ref=aitools-navi"
+  },
+  {
+    "name": "Writesonic",
+    "tagline": "SEO特化型AIライティング",
+    "features": ["SEO最適化記事生成", "Chatsonic (対話型AI)", "100+テンプレート"],
+    "commission": "30%（継続報酬）",
+    "url": "https://writesonic.com?ref=aitools-navi"
+  },
+  {
+    "name": "Grammarly",
+    "tagline": "英文チェック×AIで完璧な文章を",
+    "features": ["文法・スペルチェック", "AIリライト", "トーン調整"],
+    "commission": "$25/件",
+    "url": "https://grammarly.com?ref=aitools-navi"
+  },
+  {
+    "name": "GitHub Copilot",
+    "tagline": "AIペアプログラマーの決定版",
+    "features": ["コード自動補完", "関数自動生成", "テストコード生成"],
+    "commission": "20%（継続報酬）",
+    "url": "https://github.com/features/copilot?ref=aitools-navi"
+  },
+  {
+    "name": "Perplexity Pro",
+    "tagline": "AIリサーチエンジンの革命児",
+    "features": ["リアルタイムWeb検索", "ソース付き回答", "Pro Search（深掘り検索）"],
+    "commission": "20%（継続報酬）",
+    "url": "https://perplexity.ai?ref=aitools-navi"
+  },
+  {
+    "name": "Descript",
+    "tagline": "文字起こしから動画編集まで",
+    "features": ["テキストベース動画編集", "AI文字起こし", "Filler Word自動除去"],
+    "commission": "15%（継続報酬）",
+    "url": "https://descript.com?ref=aitools-navi"
+  },
+  {
+    "name": "Gemini Advanced",
+    "tagline": "Googleの最先端AI",
+    "features": ["マルチモーダル理解", "Google Workspace連携", "2TB Oneストレージ"],
+    "commission": "~15%",
+    "url": "https://gemini.google.com?ref=aitools-navi"
+  }
+]
