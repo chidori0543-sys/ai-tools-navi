@@ -75,6 +75,8 @@ jobs:
         run: npm ci
 
       - name: Build site
+        env:
+          BASE_PATH: /ai-tools-navi
         run: npm run build
 
       - name: Configure Pages
