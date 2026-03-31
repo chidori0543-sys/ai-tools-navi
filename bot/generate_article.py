@@ -193,8 +193,8 @@ def call_openai(prompt: str) -> str:
     """OpenAI API を呼び出して記事HTMLを取得"""
     api_key = os.environ.get("OPENAI_API_KEY")
     if not api_key:
-        logger.error("OPENAI_API_KEY が設定されていません")
-        sys.exit(1)
+        logger.warning("OPENAI_API_KEY が設定されていません — 記事生成をスキップします")
+        return ""
 
     try:
         from openai import OpenAI
@@ -369,6 +369,11 @@ def main() -> None:
 
     prompt = build_prompt(selection, year)
     content = call_openai(prompt)
+
+    if not content:
+        logger.info("記事コンテンツが空です — スキップします。")
+        return
+
     excerpt = generate_excerpt(content)
 
     article = {

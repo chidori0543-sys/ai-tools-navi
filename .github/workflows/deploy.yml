@@ -55,6 +55,7 @@ jobs:
 
   build-deploy:
     needs: generate-content
+    if: always() && !cancelled()
     runs-on: ubuntu-latest
     environment:
       name: github-pages
